@@ -23,7 +23,7 @@ EVOLVE / EVOLVE RF now has a dedicated business/product website:
 
 **https://evolve-rf-web-app.vercel.app/**
 
-The old portfolio paths `evolve.html` and `evolve-beta.html` are retained only as compatibility redirects so previously shared links continue to work.
+The old portfolio pages `evolve.html` and `evolve-beta.html` were removed on 27 December 2026.
 
 Employer-relevant technical case studies remain here because they demonstrate Dan's engineering work. Full EVOLVE product/business positioning, the live EVOLVE RF guide, platform architecture, and public product evidence live on the separate EVOLVE site.
 
